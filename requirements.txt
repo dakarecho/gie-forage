@@ -1,0 +1,23 @@
+# Django et DRF
+Django==4.2.0
+djangorestframework==3.14.0
+django-cors-headers==4.0.0
+
+# Base de Données
+mysqlclient==2.2.0
+PyMySQL==1.1.0
+
+# Environnement
+python-decouple==3.8
+python-dotenv==1.0.0
+
+# Production
+gunicorn==21.2.0
+whitenoise==6.5.0
+
+# Sécurité
+django-environ==0.10.0
+
+# Utilities
+Pillow==10.0.0
+requests==2.31.0

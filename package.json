@@ -1,0 +1,52 @@
+{
+  "name": "gie-forage",
+  "private": false,
+  "version": "1.2.0",
+  "type": "module",
+  "description": "Système complet de gestion GIE pour mini forages - Clients, Devis, Factures, Comptabilité",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dakarecho/gie-forage.git"
+  },
+  "homepage": "https://gie-forage.netlify.app",
+  "author": "GIE Forage Management",
+  "license": "MIT",
+  "keywords": [
+    "gie",
+    "forage",
+    "gestion",
+    "react",
+    "vite",
+    "tailwind",
+    "benin",
+    "mini-forage",
+    "comptabilité",
+    "facturation"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:check": "tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "clsx": "2.1.1",
+    "date-fns": "^4.4.0",
+    "lucide-react": "^1.17.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tailwind-merge": "3.4.0",
+    "zustand": "^5.0.14"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "vite": "7.3.2",
+    "vite-plugin-singlefile": "2.3.0"
+  }
+}
